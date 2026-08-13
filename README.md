@@ -1,3 +1,5 @@
+
+
 # UniRealtime
 
 [![Unity Version](https://img.shields.io/badge/Unity-2022.3%2B-blueviolet?logo=unity)](https://unity.com/releases/editor/archive)
@@ -39,7 +41,7 @@ UniRealtimeは、OpenAIのRealtime APIをUnityプロジェクトに簡単に統�
 
 1. [unity-websocket](https://github.com/mikerochip/unity-websocket)をインストールします
 
-2. 任意で[UniTask](https://github.com/Cysharp/UniTask)をインストールします。こちらをしようしない場合は，内部処理はTaskを使用します。
+2. 任意で[UniTask](https://github.com/Cysharp/UniTask)をインストールします。こちらを使用しない場合は，内部処理はTaskを使用します。
 
 ## Package Manager
 1. Package Managerを開きます。
